@@ -1,6 +1,8 @@
 # italianRAG: document AI for Italian corporate filings
 
 > I built this during an internship, so the code is private. This page covers the problem, the architecture, how it was evaluated and what it can't do, without any internship material.
+>
+> A shorter, illustrated version is on my portfolio: <https://tzii.github.io/italianrag.html>.
 
 ## Overview
 
